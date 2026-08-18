@@ -1,0 +1,19 @@
+# Environment variables and secrets
+.env
+*.env
+
+# Python cache & virtual environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Data and generated resumes
+data/faiss_index/
+resumes/*.pdf
+
+# IDE configs
+.vscode/
+.idea/
